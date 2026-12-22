@@ -1,0 +1,23 @@
+# CodeAlpha_Calculator
+
+Scientific calculator built with HTML, CSS and JavaScript for the CodeAlpha Frontend Development Internship (Task 2).
+
+## Features
+- Basic operations: addition, subtraction, multiplication, division, percent, sign change
+- Scientific functions: sin, cos, tan and inverses, sinh/cosh/tanh, ln, log, square root, cube root, powers (x^2, x^3, x^y, e^x, 10^x), 1/x, |x|, factorial, mod, pi, e, EXP
+- Brackets, implicit multiplication (2pi, 3(4+5)) and correct operator precedence
+- 2nd key for inverse functions, DEG/RAD switch
+- Live result preview while typing, Ans (previous answer)
+- Memory keys: MC, MR, M+, M-, MS
+- History tab in the side bar (click an item to reuse it), saved in the browser
+- Clear, backspace, error messages (divide by zero, math error, syntax error)
+- Full keyboard support, click the screen to copy the result
+- Two separate interfaces: Simple mode (basic keys only) and Scientific mode (full scientific keypad + basic keys), switched from the top bar
+- History panel (delete one calculation with its bin icon, or "Clear all") (opens between the screen and keys on phones, beside the calculator on computers)
+- Red and white theme, responsive layout
+
+## How to run
+Open `index.html` in any browser.
+
+## Technologies
+HTML5, CSS3, JavaScript (ES6). Expressions are evaluated by a custom parser (no eval).
